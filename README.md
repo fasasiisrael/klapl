@@ -18,7 +18,7 @@ A secure execution substrate for autonomous on-chain agents on Solana Devnet. Ag
 
 **Note**: Devnet faucet has a **daily limit of 1 SOL per project** (regardless of RPC provider). If you encounter rate limit errors:
 - **Important**: Helius/Alchemy RPC helps with RPC rate limits, but **does NOT bypass the faucet's 1 SOL/day limit**
-- The code now requests 1 SOL (the daily limit) instead of 5 SOL
+
 - If you hit the daily limit: wait 24 hours, manually fund the wallet, or set `SKIP_AIRDROP=true`
 - For RPC rate limits (429 errors): provider endpoints help, but faucet daily limits still apply
 
